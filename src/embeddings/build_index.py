@@ -126,7 +126,8 @@ def build_one(client, strategy, model_key, data_dir, limit, batch_size, embedder
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--strategies", nargs="+", default=STRATEGIES, choices=STRATEGIES)
+    ap.add_argument("--strategies", nargs="+", default=STRATEGIES,
+                    help="имена файлов из data/processed (fixed, headers, fixed_s250_o0 ...)")
     ap.add_argument("--models", nargs="+", default=["minilm", "bge"], choices=list(MODELS))
     ap.add_argument("--data-dir", type=Path, default=ROOT / "data")
     ap.add_argument("--limit", type=int, default=None, help="взять только первые N chunks (для пробы)")

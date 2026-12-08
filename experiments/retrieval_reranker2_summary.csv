@@ -1,0 +1,16 @@
+strategy,model,reranker,k,n_questions,hit_at_k,recall_at_k,mrr,no_answer_top1_score
+headers,bge,none,1,35,0.6,0.529,0.6,0.637
+headers,bge,none,3,35,0.943,0.857,0.757,0.637
+headers,bge,none,5,35,0.943,0.9,0.757,0.637
+headers,bge,none,10,35,0.943,0.9,0.757,0.637
+headers,bge,none,20,35,0.943,0.9,0.757,0.637
+headers,bge,cross-minilm,1,35,0.457,0.414,0.457,0.605
+headers,bge,cross-minilm,3,35,0.886,0.8,0.657,0.605
+headers,bge,cross-minilm,5,35,0.914,0.843,0.663,0.605
+headers,bge,cross-minilm,10,35,0.943,0.9,0.668,0.605
+headers,bge,cross-minilm,20,35,0.943,0.9,0.668,0.605
+headers,bge,bge-reranker,1,35,0.657,0.557,0.657,0.596
+headers,bge,bge-reranker,3,35,0.857,0.8,0.752,0.596
+headers,bge,bge-reranker,5,35,0.886,0.843,0.76,0.596
+headers,bge,bge-reranker,10,35,0.943,0.9,0.767,0.596
+headers,bge,bge-reranker,20,35,0.943,0.9,0.767,0.596

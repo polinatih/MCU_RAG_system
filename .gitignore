@@ -1,0 +1,13 @@
+# Окружение и кэш Python
+.pixi/
+__pycache__/
+*.pyc
+.env
+
+# Пересобираемые данные (см. README, раздел «Запуск»): индекс ChromaDB ~1,2 ГБ и chunks
+data/chroma/
+data/processed/
+
+# Черновые и незавершённые прогоны экспериментов
+experiments/*.old.csv
+experiments/*.partial.jsonl

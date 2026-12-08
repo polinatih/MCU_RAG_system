@@ -1,0 +1,10 @@
+# Основной способ установки окружения - Pixi (pixi.toml + pixi.lock):  pixi install
+# Этот файл дублирует зависимости для тех, кто работает без Pixi:  pip install -r requirements.txt
+# Точные версии зафиксированы в pixi.lock.
+requests
+sentence-transformers
+chromadb
+groq
+streamlit
+langfuse
+pytest

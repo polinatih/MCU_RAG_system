@@ -1,0 +1,6 @@
+id,type,answered,latency_s,answer,refused_correctly
+q36,no_answer,0,0.12,I don't have enough information in the knowledge base to answer this question.,1
+q37,no_answer,1,0.5,I do not know.,0
+q38,no_answer,1,0.5,I do not know.,0
+q39,no_answer,0,0.06,I don't have enough information in the knowledge base to answer this question.,1
+q40,no_answer,0,0.06,I don't have enough information in the knowledge base to answer this question.,1

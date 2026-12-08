@@ -1,0 +1,8 @@
+variant,llm,prompt,top_n,min_score,reranker,n_answerable,correct_rate,faithful_rate,false_refusal_rate,n_unanswerable,refusal_rate,avg_latency_s,median_latency_s
+gpt-oss-120b_basic_n5_s0p0_none_only-no_answer,gpt-oss-120b,basic,5,0.0,none_only-no_answer,0,,,,5,0.0,5.53,
+gpt-oss-120b_basic_n5_s0p65_none_only-no_answer,gpt-oss-120b,basic,5,0.65,none_only-no_answer,0,,,,5,0.6,0.25,
+gpt-oss-120b_strict2_n3_s0p65_none,gpt-oss-120b,strict2,3,0.65,none,35,0.857,0.969,0.086,5,0.8,1.0,0.81
+gpt-oss-120b_strict2_n5_s0p0_none_only-no_answer,gpt-oss-120b,strict2,5,0.0,none_only-no_answer,0,,,,5,1.0,3.62,
+gpt-oss-120b_strict2_n5_s0p65_none,gpt-oss-120b,strict2,5,0.65,none,35,0.886,0.97,0.057,5,1.0,53.03,1.05
+gpt-oss-120b_strict_n3_s0p65_none,gpt-oss-120b,strict,3,0.65,none,35,0.857,0.969,0.086,5,0.8,573.94,631.92
+gpt-oss-20b_strict2_n5_s0p65_none,gpt-oss-20b,strict2,5,0.65,none,35,0.886,1.0,0.057,5,1.0,1.05,0.79
